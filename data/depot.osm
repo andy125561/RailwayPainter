@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="osm2svg-depot-demo">
+  <!-- Double-track mainline + running lines + a dense depot fan.
+       Mirrors real EMU depot data: running lines and fan tracks are often
+       plain railway=rail / railway=service ways without service tags. -->
+
+  <!-- Mainline (route member) -->
+  <node id="1" lat="46.5000" lon="6.5000"/>
+  <node id="2" lat="46.5010" lon="6.5050"/>
+  <node id="3" lat="46.5020" lon="6.5100"/>
+  <!-- Parallel double-track twin (NOT in the route; dropped in mainline-only) -->
+  <node id="4" lat="46.5002" lon="6.5000"/>
+  <node id="5" lat="46.5012" lon="6.5050"/>
+  <node id="6" lat="46.5022" lon="6.5100"/>
+  <way id="100">
+    <nd ref="1"/><nd ref="2"/><nd ref="3"/>
+    <tag k="railway" v="rail"/>
+    <tag k="name" v="Demo Intercity"/>
+  </way>
+  <way id="200">
+    <nd ref="4"/><nd ref="5"/><nd ref="6"/>
+    <tag k="railway" v="rail"/>
+    <tag k="name" v="Demo Intercity (twin)"/>
+  </way>
+
+  <!-- Running lines (走行线): connect the mainline to the depot fan -->
+  <node id="7" lat="46.5050" lon="6.5040"/>
+  <node id="8" lat="46.5080" lon="6.5045"/>
+  <way id="300">
+    <nd ref="2"/><nd ref="7"/><nd ref="8"/>
+    <tag k="railway" v="rail"/>
+    <tag k="usage" v="branch"/>
+    <tag k="name" v="动车走行A线"/>
+  </way>
+
+  <!-- Dense depot fan (配线) -->
+  <node id="9" lat="46.5090" lon="6.5020"/>
+  <node id="10" lat="46.5090" lon="6.5040"/>
+  <node id="11" lat="46.5090" lon="6.5060"/>
+  <node id="12" lat="46.5110" lon="6.5020"/>
+  <node id="13" lat="46.5110" lon="6.5040"/>
+  <node id="14" lat="46.5110" lon="6.5060"/>
+  <node id="15" lat="46.5130" lon="6.5030"/>
+  <node id="16" lat="46.5130" lon="6.5050"/>
+  <way id="400">
+    <nd ref="8"/><nd ref="9"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="401">
+    <nd ref="8"/><nd ref="10"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="402">
+    <nd ref="9"/><nd ref="10"/><nd ref="11"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="403">
+    <nd ref="9"/><nd ref="12"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="404">
+    <nd ref="10"/><nd ref="13"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="405">
+    <nd ref="11"/><nd ref="14"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="406">
+    <nd ref="12"/><nd ref="13"/><nd ref="14"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="407">
+    <nd ref="12"/><nd ref="15"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="408">
+    <nd ref="14"/><nd ref="16"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="409">
+    <nd ref="15"/><nd ref="16"/>
+    <tag k="railway" v="service"/>
+  </way>
+
+  <!-- Passenger route defines the single mainline -->
+  <relation id="99">
+    <member type="way" ref="100" role=""/>
+    <tag k="type" v="route"/>
+    <tag k="route" v="railway"/>
+    <tag k="name" v="Demo Intercity"/>
+    <tag k="ref" v="D"/>
+  </relation>
+</osm>

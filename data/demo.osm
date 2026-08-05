@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="osm2svg-demo">
+  <!-- A small fictional town: a river, a lake, a park, roads, buildings and labels. -->
+  <node id="1" lat="46.5200" lon="6.6300"/>
+  <node id="2" lat="46.5210" lon="6.6310"/>
+  <node id="3" lat="46.5205" lon="6.6320"/>
+  <node id="4" lat="46.5195" lon="6.6315"/>
+  <node id="5" lat="46.5185" lon="6.6320"/>
+  <node id="6" lat="46.5180" lon="6.6305"/>
+  <node id="7" lat="46.5190" lon="6.6290"/>
+  <node id="8" lat="46.5200" lon="6.6280"/>
+
+  <!-- Lake (closed way) -->
+  <node id="10" lat="46.5240" lon="6.6280"/>
+  <node id="11" lat="46.5250" lon="6.6300"/>
+  <node id="12" lat="46.5245" lon="6.6320"/>
+  <node id="13" lat="46.5230" lon="6.6325"/>
+  <node id="14" lat="46.5225" lon="6.6300"/>
+  <way id="101" visible="true">
+    <nd ref="10"/><nd ref="11"/><nd ref="12"/><nd ref="13"/><nd ref="14"/><nd ref="10"/>
+    <tag k="natural" v="water"/>
+    <tag k="name" v="Blue Lake"/>
+  </way>
+
+  <!-- Park -->
+  <node id="20" lat="46.5170" lon="6.6290"/>
+  <node id="21" lat="46.5180" lon="6.6280"/>
+  <node id="22" lat="46.5175" lon="6.6265"/>
+  <node id="23" lat="46.5165" lon="6.6270"/>
+  <way id="102">
+    <nd ref="20"/><nd ref="21"/><nd ref="22"/><nd ref="23"/><nd ref="20"/>
+    <tag k="leisure" v="park"/>
+    <tag k="name" v="Central Park"/>
+  </way>
+
+  <!-- River running through -->
+  <way id="103">
+    <nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="5"/><nd ref="6"/><nd ref="7"/><nd ref="8"/>
+    <tag k="waterway" v="river"/>
+    <tag k="name" v="Green River"/>
+  </way>
+
+  <!-- Main road -->
+  <way id="104">
+    <nd ref="1"/><nd ref="6"/>
+    <tag k="highway" v="primary"/>
+    <tag k="name" v="Main Street"/>
+  </way>
+
+  <!-- Secondary roads -->
+  <way id="105">
+    <nd ref="6"/><nd ref="5"/><nd ref="4"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="name" v="Riverside Ave"/>
+  </way>
+  <way id="106">
+    <nd ref="1"/><nd ref="2"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Old Mill Rd"/>
+  </way>
+
+  <!-- Railway -->
+  <way id="107">
+    <nd ref="8"/><nd ref="7"/><nd ref="6"/>
+    <tag k="railway" v="rail"/>
+  </way>
+  <!-- Depot: running lines (走行线) to the mainline + a dense internal track fan -->
+  <node id="80" lat="46.5175" lon="6.6302"/>
+  <node id="81" lat="46.5170" lon="6.6300"/>
+  <node id="82" lat="46.5170" lon="6.6293"/>
+  <node id="83" lat="46.5176" lon="6.6298"/>
+  <node id="84" lat="46.5176" lon="6.6290"/>
+  <node id="85" lat="46.5180" lon="6.6292"/>
+  <node id="86" lat="46.5173" lon="6.6295"/>
+  <node id="87" lat="46.5171" lon="6.6288"/>
+  <node id="88" lat="46.5178" lon="6.6295"/>
+  <node id="89" lat="46.5175" lon="6.6288"/>
+  <node id="90" lat="46.5172" lon="6.6283"/>
+  <way id="124">
+    <nd ref="6"/><nd ref="80"/>
+    <tag k="railway" v="rail"/>
+    <tag k="service" v="yard"/>
+  </way>
+  <way id="125">
+    <nd ref="6"/><nd ref="81"/><nd ref="82"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="126">
+    <nd ref="80"/><nd ref="83"/><nd ref="84"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="127">
+    <nd ref="80"/><nd ref="85"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="128">
+    <nd ref="81"/><nd ref="86"/><nd ref="87"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="129">
+    <nd ref="84"/><nd ref="88"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="130">
+    <nd ref="86"/><nd ref="89"/><nd ref="90"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="131">
+    <nd ref="87"/><nd ref="90"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="132">
+    <nd ref="88"/><nd ref="89"/>
+    <tag k="railway" v="service"/>
+  </way>
+  <way id="133">
+    <nd ref="85"/><nd ref="90"/>
+    <tag k="railway" v="service"/>
+  </way>
+
+  <!-- Buildings -->
+  <node id="30" lat="46.5198" lon="6.6302"/>
+  <node id="31" lat="46.5198" lon="6.6308"/>
+  <node id="32" lat="46.5193" lon="6.6308"/>
+  <node id="33" lat="46.5193" lon="6.6302"/>
+  <way id="108">
+    <nd ref="30"/><nd ref="31"/><nd ref="32"/><nd ref="33"/><nd ref="30"/>
+    <tag k="building" v="yes"/>
+  </way>
+
+  <node id="40" lat="46.5203" lon="6.6300"/>
+  <node id="41" lat="46.5203" lon="6.6305"/>
+  <node id="42" lat="46.5201" lon="6.6305"/>
+  <node id="43" lat="46.5201" lon="6.6300"/>
+  <way id="109">
+    <nd ref="40"/><nd ref="41"/><nd ref="42"/><nd ref="43"/><nd ref="40"/>
+    <tag k="building" v="residential"/>
+  </way>
+
+  <!-- Place nodes -->
+  <node id="50" lat="46.5210" lon="6.6300">
+    <tag k="place" v="town"/>
+    <tag k="name" v="Rivertown"/>
+  </node>
+  <node id="51" lat="46.5188" lon="6.6308">
+    <tag k="place" v="suburb"/>
+    <tag k="name" v="Mill Quarter"/>
+  </node>
+
+  <!-- Multipolygon: meadow with a pond hole -->
+  <node id="60" lat="46.5150" lon="6.6320"/>
+  <node id="61" lat="46.5160" lon="6.6340"/>
+  <node id="62" lat="46.5145" lon="6.6355"/>
+  <node id="63" lat="46.5135" lon="6.6335"/>
+  <node id="64" lat="46.5152" lon="6.6333"/>
+  <node id="65" lat="46.5154" lon="6.6338"/>
+  <node id="66" lat="46.5151" lon="6.6340"/>
+  <way id="110">
+    <nd ref="60"/><nd ref="61"/><nd ref="62"/><nd ref="63"/><nd ref="60"/>
+    <tag k="landuse" v="meadow"/>
+  </way>
+  <way id="111">
+    <nd ref="64"/><nd ref="65"/><nd ref="66"/><nd ref="64"/>
+    <tag k="natural" v="water"/>
+  </way>
+  <relation id="200">
+    <member type="way" ref="110" role="outer"/>
+    <member type="way" ref="111" role="inner"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="landuse" v="meadow"/>
+  </relation>
+
+  <!-- Transit: metro line with stations, a tram line, and an interchange at S2 -->
+  <node id="70" lat="46.5220" lon="6.6345"><tag k="railway" v="station"/><tag k="name" v="North End"/></node>
+  <node id="71" lat="46.5205" lon="6.6350"><tag k="railway" v="station"/><tag k="name" v="Central Exchange"/></node>
+  <node id="72" lat="46.5190" lon="6.6345"><tag k="railway" v="station"/><tag k="name" v="Market Sq"/></node>
+  <node id="73" lat="46.5178" lon="6.6355"><tag k="railway" v="station"/><tag k="name" v="South Gate"/></node>
+  <node id="74" lat="46.5195" lon="6.6370"><tag k="railway" v="tram_stop"/><tag k="name" v="Riverside Stop"/></node>
+  <node id="75" lat="46.5215" lon="6.6365"><tag k="railway" v="tram_stop"/><tag k="name" v="Hilltop Stop"/></node>
+  <node id="76" lat="46.5187" lon="6.6372"/>
+  <node id="77" lat="46.5193" lon="6.6372"/>
+  <node id="78" lat="46.5193" lon="6.6378"/>
+  <node id="79" lat="46.5187" lon="6.6378"/>
+  <way id="120">
+    <nd ref="70"/><nd ref="71"/>
+    <tag k="railway" v="subway"/>
+    <tag k="name" v="Metro Line 1 (tunnel)"/>
+    <tag k="tunnel" v="yes"/>
+    <tag k="layer" v="-1"/>
+  </way>
+  <way id="123">
+    <nd ref="71"/><nd ref="72"/><nd ref="73"/>
+    <tag k="railway" v="subway"/>
+    <tag k="name" v="Metro Line 1 (viaduct)"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="121">
+    <nd ref="74"/><nd ref="71"/><nd ref="75"/>
+    <tag k="railway" v="tram"/>
+    <tag k="name" v="Riverside Tram"/>
+  </way>
+  <way id="122">
+    <nd ref="76"/><nd ref="77"/><nd ref="78"/><nd ref="79"/><nd ref="76"/>
+    <tag k="public_transport" v="platform"/>
+    <tag k="name" v="Riverside Stop Platform"/>
+  </way>
+  <relation id="210">
+    <member type="way" ref="120" role=""/>
+    <member type="way" ref="123" role=""/>
+    <tag k="type" v="route"/>
+    <tag k="route" v="subway"/>
+    <tag k="ref" v="1"/>
+    <tag k="name" v="Line 1"/>
+    <tag k="colour" v="#d64541"/>
+  </relation>
+  <relation id="211">
+    <member type="way" ref="121" role=""/>
+    <tag k="type" v="route"/>
+    <tag k="route" v="tram"/>
+    <tag k="ref" v="T"/>
+    <tag k="name" v="Riverside Tram"/>
+  </relation>
+</osm>

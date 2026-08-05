@@ -1,0 +1,31 @@
+{
+  "name": "osm2svg",
+  "version": "0.1.0",
+  "description": "Convert OpenStreetMap data (XML/PBF) to SVG maps",
+  "type": "module",
+  "bin": {
+    "osm2svg": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "osm-pbf-parser": "^2.3.0",
+    "sax": "^1.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/sax": "^1.2.7",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
